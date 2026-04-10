@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .box {
+        background-color: lightskyblue;
+        border: 1px solid black;
+        text-align: center;
+        margin: 5px;
+      }
+
+      @media screen and (max-width: 768px) {
+        .container {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media screen and (max-width: 480px) {
+          .container {
+            grid-template-columns: repeat(2, 1fr);
+          }
+          .box p {
+            font-size: 12px;
+          }
+          .box h1 {
+            font-size: 30px;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+      <div class="box">
+        <h1>Artikel</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
+          ullam itaque cumque. Ipsam esse consectetur maxime obcaecati commodi
+          aliquam perspiciatis molestiae veritatis, culpa quisquam explicabo,
+          quia dignissimos tempora cupiditate quo!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
